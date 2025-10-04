@@ -42,7 +42,7 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
 <head>
     <meta charset="UTF-8">
     <title>Cadastro de Visitantes</title>
-  
+
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
 
     <style>
@@ -177,7 +177,11 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
             <label for="telefone">Telefone:</label>
             <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
             <button type="submit">Salvar</button>
-            <a href="http://localhost/cvd/index.html">voltar</a>
+            <div style="display: flex; justify-content: center; gap: 16px; margin-top: 10px;">
+                <a href="http://localhost/cvd/index.html">voltar</a>
+                <a href="http://localhost/cvd/tabela.php">tabela</a>
+            </div>
+
         </form>
     </div>
 
@@ -196,4 +200,5 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
         }
     </script>
 </body>
+
 </html>

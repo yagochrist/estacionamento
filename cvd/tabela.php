@@ -35,7 +35,6 @@
             </tr>
         </thead>
         <tbody>
-            <!-- Linhas em branco -->
             <tr>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
